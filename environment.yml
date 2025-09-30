@@ -8,8 +8,6 @@ dependencies:
   - matplotlib
   - pillow
   - requests
-  - jupyterlab
-  - ipywidgets
   - pip
   - pip:
       - tqdm
