@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fashion-trend-intel"
+version = "0.1.0"
+description = "Segmentation vêtements + visualisation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "matplotlib",
+  "pillow",
+  "requests",
+  "tqdm",
+  "python-dotenv",
+]
+
+[project.urls]
+Repository = "https://github.com/lucas-de-souza-pereira/fashion-trend-intelligence"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

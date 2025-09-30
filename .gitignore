@@ -1,0 +1,23 @@
+﻿.env
+.conda/
+
+# python
+__pycache__/
+*.egg-info/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
+
+# artefacts
+outputs/
+data/interim/
+data/processed/
+
+# OS / éditeurs
+.idea/
+.vscode/
+.DS_Store

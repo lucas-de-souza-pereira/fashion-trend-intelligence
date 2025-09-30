@@ -1,0 +1,17 @@
+﻿name: fti
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - matplotlib
+  - pillow
+  - requests
+  - jupyterlab
+  - ipywidgets
+  - pip
+  - pip:
+      - tqdm
+      - python-dotenv
+      - -e .
